@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Font Typography Inspector</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <h1 class="popup__title">Font Typography Inspector</h1>
+      <p class="popup__description">
+        Toggle inspector mode, then click text on the page to inspect typography styles.
+      </p>
+
+      <button id="toggleButton" class="popup__button" type="button">Toggle Inspector Mode</button>
+
+      <p id="statusText" class="popup__status" aria-live="polite">Ready.</p>
+
+      <ul class="popup__tips">
+        <li>Shortcut: <strong>Ctrl + Shift + F</strong></li>
+        <li>Press <strong>Esc</strong> to exit mode quickly</li>
+      </ul>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

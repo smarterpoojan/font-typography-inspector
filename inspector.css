@@ -1,0 +1,135 @@
+/* In-page inspector styles for Font Typography Inspector. */
+
+.fti-inspector-enabled,
+.fti-inspector-enabled * {
+  cursor: crosshair !important;
+}
+
+.fti-highlight {
+  outline: 2px dashed #2563eb !important;
+  outline-offset: 2px !important;
+  background-image: linear-gradient(rgba(37, 99, 235, 0.12), rgba(37, 99, 235, 0.12)) !important;
+}
+
+.fti-panel {
+  all: initial;
+  position: absolute;
+  z-index: 2147483647;
+  width: 360px;
+  max-width: calc(100vw - 24px);
+  max-height: calc(100vh - 24px);
+  overflow: auto;
+  border: 1px solid #dbe2ea;
+  border-radius: 12px;
+  box-shadow: 0 12px 40px rgba(15, 23, 42, 0.18);
+  background: #ffffff;
+  color: #0f172a;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+.fti-header,
+.fti-body,
+.fti-footer,
+.fti-row,
+.fti-row span,
+.fti-row button,
+.fti-title,
+.fti-close-btn,
+.fti-copy-all-btn {
+  all: revert;
+  box-sizing: border-box;
+}
+
+.fti-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.fti-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.fti-close-btn {
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #f8fafc;
+  color: #0f172a;
+  font-size: 12px;
+  line-height: 1;
+  padding: 6px 8px;
+  cursor: pointer;
+}
+
+.fti-close-btn:hover {
+  background: #f1f5f9;
+}
+
+.fti-body {
+  padding: 10px 12px;
+}
+
+.fti-row {
+  display: grid;
+  grid-template-columns: minmax(95px, 1fr) 2fr auto;
+  gap: 8px;
+  align-items: center;
+  padding: 7px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.fti-row:last-child {
+  border-bottom: none;
+}
+
+.fti-key {
+  font-size: 12px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.fti-value {
+  font-size: 12px;
+  color: #0f172a;
+  word-break: break-word;
+}
+
+.fti-copy-btn {
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 4px 8px;
+  background: #f8fafc;
+  color: #0f172a;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.fti-copy-btn:hover {
+  background: #eef2ff;
+}
+
+.fti-footer {
+  padding: 10px 12px 12px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.fti-copy-all-btn {
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  padding: 9px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  background: #2563eb;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.fti-copy-all-btn:hover {
+  background: #1d4ed8;
+}

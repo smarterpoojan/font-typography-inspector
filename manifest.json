@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Font Typography Inspector",
+  "description": "Inspect typography styles on any webpage with a click.",
+  "version": "1.0.1",
+  "permissions": ["activeTab", "scripting"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Font Typography Inspector",
+    "default_popup": "popup.html"
+  },
+  "commands": {
+    "toggle-inspector": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+F"
+      },
+      "description": "Enable or disable Font Typography Inspector mode"
+    }
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["inspector.css"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
